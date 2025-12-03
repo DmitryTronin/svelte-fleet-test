@@ -11,12 +11,6 @@
 
 <section>
     <h1>
-    <!-- other twcss classes to try for class="inline-flex": items-center px-3 py-2 h-8 font-semibold leading-6 text-sm dr-tw-shadow rounded-md text-white bg-indigo-500 hover:bg-indigo-600 transition ease-in-out duration-150 -->
-    <button type="button"
-            on:click={newSubscription}
-            class="inline-">
-        Subscribe
-    </button>
 		<span class="welcome">
 			<picture>
 				<source srcset={welcome} type="image/webp"/>
