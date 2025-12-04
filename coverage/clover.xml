@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1764844630122" clover="3.2.0">
+  <project timestamp="1764844630122" name="All files">
+    <metrics statements="162" coveredstatements="136" conditionals="80" coveredconditionals="66" methods="53" coveredmethods="47" elements="295" coveredelements="249" complexity="0" loc="162" ncloc="162" packages="3" files="10" classes="10"/>
+    <package name="lib.stores">
+      <metrics statements="46" coveredstatements="46" conditionals="24" coveredconditionals="20" methods="25" coveredmethods="25"/>
+      <file name="modal.js" path="/Users/user/projects/svelte-fleet-test/src/lib/stores/modal.js">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="5" coveredmethods="5"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="22" count="21" type="stmt"/>
+        <line num="32" count="26" type="stmt"/>
+        <line num="42" count="8" type="stmt"/>
+        <line num="50" count="1" type="stmt"/>
+      </file>
+      <file name="theme.js" path="/Users/user/projects/svelte-fleet-test/src/lib/stores/theme.js">
+        <metrics statements="23" coveredstatements="23" conditionals="16" coveredconditionals="12" methods="5" coveredmethods="5"/>
+        <line num="9" count="14" type="cond" truecount="1" falsecount="1"/>
+        <line num="10" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="14" type="stmt"/>
+        <line num="14" count="14" type="stmt"/>
+        <line num="21" count="5" type="cond" truecount="1" falsecount="1"/>
+        <line num="22" count="5" type="stmt"/>
+        <line num="23" count="5" type="stmt"/>
+        <line num="25" count="5" type="stmt"/>
+        <line num="31" count="6" type="stmt"/>
+        <line num="32" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="33" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="34" count="6" type="stmt"/>
+        <line num="35" count="6" type="stmt"/>
+        <line num="37" count="6" type="stmt"/>
+        <line num="44" count="3" type="cond" truecount="1" falsecount="1"/>
+        <line num="45" count="3" type="stmt"/>
+        <line num="46" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="1" type="stmt"/>
+        <line num="48" count="1" type="stmt"/>
+        <line num="49" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="58" count="14" type="stmt"/>
+      </file>
+      <file name="toast.js" path="/Users/user/projects/svelte-fleet-test/src/lib/stores/toast.js">
+        <metrics statements="17" coveredstatements="17" conditionals="6" coveredconditionals="6" methods="15" coveredmethods="15"/>
+        <line num="7" count="5" type="stmt"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="11" count="5" type="stmt"/>
+        <line num="21" count="40" type="stmt"/>
+        <line num="22" count="40" type="stmt"/>
+        <line num="29" count="40" type="stmt"/>
+        <line num="31" count="40" type="cond" truecount="2" falsecount="0"/>
+        <line num="32" count="38" type="stmt"/>
+        <line num="33" count="7" type="stmt"/>
+        <line num="37" count="40" type="stmt"/>
+        <line num="44" count="6" type="stmt"/>
+        <line num="50" count="43" type="stmt"/>
+        <line num="57" count="1" type="stmt"/>
+        <line num="64" count="1" type="stmt"/>
+        <line num="71" count="1" type="stmt"/>
+        <line num="78" count="1" type="stmt"/>
+        <line num="83" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="lib.utils">
+      <metrics statements="74" coveredstatements="55" conditionals="37" coveredconditionals="29" methods="21" coveredmethods="17"/>
+      <file name="constants.js" path="/Users/user/projects/svelte-fleet-test/src/lib/utils/constants.js">
+        <metrics statements="11" coveredstatements="11" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+        <line num="45" count="1" type="stmt"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="63" count="1" type="stmt"/>
+      </file>
+      <file name="debounce.js" path="/Users/user/projects/svelte-fleet-test/src/lib/utils/debounce.js">
+        <metrics statements="11" coveredstatements="11" conditionals="4" coveredconditionals="4" methods="6" coveredmethods="6"/>
+        <line num="10" count="9" type="stmt"/>
+        <line num="11" count="16" type="stmt"/>
+        <line num="12" count="9" type="stmt"/>
+        <line num="13" count="9" type="stmt"/>
+        <line num="16" count="16" type="stmt"/>
+        <line num="17" count="16" type="stmt"/>
+        <line num="30" count="10" type="stmt"/>
+        <line num="31" count="26" type="cond" truecount="2" falsecount="0"/>
+        <line num="32" count="18" type="stmt"/>
+        <line num="33" count="18" type="stmt"/>
+        <line num="34" count="18" type="stmt"/>
+      </file>
+      <file name="format.js" path="/Users/user/projects/svelte-fleet-test/src/lib/utils/format.js">
+        <metrics statements="26" coveredstatements="26" conditionals="25" coveredconditionals="25" methods="11" coveredmethods="11"/>
+        <line num="10" count="8" type="stmt"/>
+        <line num="23" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="9" type="stmt"/>
+        <line num="34" count="2" type="stmt"/>
+        <line num="43" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="45" count="5" type="stmt"/>
+        <line num="55" count="16" type="stmt"/>
+        <line num="68" count="7" type="stmt"/>
+        <line num="77" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="79" count="12" type="stmt"/>
+        <line num="80" count="12" type="stmt"/>
+        <line num="81" count="12" type="stmt"/>
+        <line num="83" count="12" type="stmt"/>
+        <line num="93" count="7" type="cond" truecount="4" falsecount="0"/>
+        <line num="94" count="2" type="stmt"/>
+        <line num="103" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="104" count="8" type="stmt"/>
+        <line num="105" count="8" type="stmt"/>
+        <line num="106" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="107" count="5" type="stmt"/>
+        <line num="109" count="3" type="stmt"/>
+        <line num="118" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="119" count="7" type="stmt"/>
+        <line num="121" count="12" type="stmt"/>
+      </file>
+      <file name="validation.js" path="/Users/user/projects/svelte-fleet-test/src/lib/utils/validation.js">
+        <metrics statements="26" coveredstatements="7" conditionals="8" coveredconditionals="0" methods="4" coveredmethods="0"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="46" count="1" type="stmt"/>
+        <line num="63" count="1" type="stmt"/>
+        <line num="77" count="1" type="stmt"/>
+        <line num="94" count="1" type="stmt"/>
+        <line num="104" count="1" type="stmt"/>
+        <line num="116" count="0" type="stmt"/>
+        <line num="117" count="0" type="stmt"/>
+        <line num="118" count="0" type="stmt"/>
+        <line num="120" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="121" count="0" type="stmt"/>
+        <line num="122" count="0" type="stmt"/>
+        <line num="123" count="0" type="stmt"/>
+        <line num="124" count="0" type="stmt"/>
+        <line num="126" count="0" type="stmt"/>
+        <line num="128" count="0" type="stmt"/>
+        <line num="140" count="0" type="stmt"/>
+        <line num="141" count="0" type="stmt"/>
+        <line num="142" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="143" count="0" type="stmt"/>
+        <line num="145" count="0" type="stmt"/>
+        <line num="147" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="148" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="150" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="routes.sverdle">
+      <metrics statements="42" coveredstatements="35" conditionals="19" coveredconditionals="17" methods="7" coveredmethods="5"/>
+      <file name="game.js" path="/Users/user/projects/svelte-fleet-test/src/routes/sverdle/game.js">
+        <metrics statements="28" coveredstatements="28" conditionals="15" coveredconditionals="15" methods="3" coveredmethods="3"/>
+        <line num="9" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="10" count="13" type="stmt"/>
+        <line num="12" count="13" type="stmt"/>
+        <line num="13" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="16" count="2" type="stmt"/>
+        <line num="17" count="2" type="stmt"/>
+        <line num="18" count="2" type="stmt"/>
+        <line num="21" count="15" type="stmt"/>
+        <line num="30" count="11" type="stmt"/>
+        <line num="31" count="11" type="stmt"/>
+        <line num="33" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="35" count="9" type="stmt"/>
+        <line num="37" count="9" type="stmt"/>
+        <line num="38" count="9" type="stmt"/>
+        <line num="41" count="9" type="stmt"/>
+        <line num="42" count="45" type="cond" truecount="2" falsecount="0"/>
+        <line num="43" count="20" type="stmt"/>
+        <line num="44" count="20" type="stmt"/>
+        <line num="51" count="9" type="stmt"/>
+        <line num="52" count="45" type="cond" truecount="2" falsecount="0"/>
+        <line num="53" count="25" type="stmt"/>
+        <line num="54" count="25" type="cond" truecount="2" falsecount="0"/>
+        <line num="55" count="6" type="stmt"/>
+        <line num="56" count="6" type="stmt"/>
+        <line num="61" count="9" type="stmt"/>
+        <line num="63" count="9" type="stmt"/>
+        <line num="70" count="3" type="stmt"/>
+      </file>
+      <file name="reduced-motion.js" path="/Users/user/projects/svelte-fleet-test/src/routes/sverdle/reduced-motion.js">
+        <metrics statements="12" coveredstatements="5" conditionals="4" coveredconditionals="2" methods="4" coveredmethods="2"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="7" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="16" count="0" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="22" count="0" type="stmt"/>
+        <line num="23" count="0" type="stmt"/>
+      </file>
+      <file name="words.server.js" path="/Users/user/projects/svelte-fleet-test/src/routes/sverdle/words.server.js">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="2321" count="1" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
