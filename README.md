@@ -1,40 +1,42 @@
-That's a fork of https://github.com/Dovernh/svelte-fleet-test
+# Svelte Fleet Test
 
-# create-svelte
+A SvelteKit demo and test application that models a small e-commerce administration panel.
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://github.com/sveltejs/kit/tree/master/packages/create-svelte).
+## Features
 
-## Creating a project
+- Analytics dashboard with revenue, product, category, and order-status charts
+- Searchable, paginated product catalog
+- Mock products, customers, orders, and analytics data stored locally as JSON
+- Read-only API endpoints for products, customers, and orders
+- Reusable UI, form, data-table, chart, and layout components
+- Theme, modal, and toast stores
+- The standard SvelteKit Sverdle game and starter pages
+- Vitest test coverage for utilities, stores, components, and the game
 
-If you're seeing this, you've probably already done this step. Congrats!
+The application has no database or authentication layer. It uses local mock data with simulated API latency, making it useful for experimenting with Svelte/SvelteKit UI patterns and automated tests.
+
+## Tech stack
+
+- SvelteKit and Vite
+- Tailwind CSS
+- Chart.js
+- Vitest and Testing Library
+- Zod and date-fns
+
+## Development
+
+Install dependencies and start the development server:
 
 ```bash
-# create a new project in the current directory
-npm create svelte@latest
-
-# create a new project in my-app
-npm create svelte@latest my-app
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```bash
+npm install
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
 
-## Building
-
-To create a production version of your app:
+Other useful commands:
 
 ```bash
-npm run build
+npm run check    # type and Svelte checks
+npm test         # run the test suite
+npm run build    # create a production build
+npm run preview  # preview the production build
 ```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
